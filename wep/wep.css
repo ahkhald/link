@@ -1,0 +1,96 @@
+body 
+{
+    background-color: black;
+    color: aliceblue;  
+}
+img{
+  width: 200px;
+  height: 100px;
+  
+}
+#ol{
+    position: absolute;
+    top: 40%;
+    left: 40%;
+    transform: translate(-50%,-50%);
+    align-self: start;
+ background-image: url(imge/R.jpg);
+  color: rgb(181, 230, 36);
+  font-family: 'Courier New', Courier, monospace;
+}
+.text{
+  background:blueviolet;
+  border-radius: 40px;
+}
+body{
+   background-size: cover;
+   display: flex;
+   justify-content: center;
+  align-items: center;
+  height: 100dvh;
+  background-image: url(./imge/الشاشة.jpg);  
+}
+.home{
+  position: absolute;
+  padding: 1px;
+  text-align: center;
+  margin-top: -650px;
+  text-decoration: none;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+  border: 1px solid #333;
+  background-color: rgb(52, 77, 77);
+
+}
+.home a{
+  
+  text-decoration: none;
+  color: aliceblue;
+  margin: 0 0 20px;
+  padding: 12px ;
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+.centerr{
+  position: absolute;
+  top: 10%;
+
+
+}
+body::before{
+  content: "";
+  position: absolute;
+  background: rgb(0, 0, 0);
+  inset: 0;
+  opacity: 0.8;
+  z-index: -1;
+}
+.centerr :hover{
+   box-shadow: 0 8px 16px 0 rgb(188, 32, 8);
+   transform: scale(1.05);
+
+}
+.list{
+   display: flex;
+   width: 400px;
+   gap: 4px;
+  justify-content: center;
+  transform-style: preserve-3d;
+  transform: perspective(1000px); 
+}
+.list .items{
+  width: 150px;
+  object-fit: cover;
+  transition: 0.3s;
+  opacity: 0.5;
+}
+.list .items:hover{
+  /* transform: translateZ(40px); */
+  transform: scale(1.2);
+  opacity: 1;
+}
+.list .items:hover + *{
+  transform: rotateY(15deg) translateZ(30px);
+  opacity: 0.7;
+}

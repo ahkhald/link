@@ -1,0 +1,84 @@
+img{
+  width: 300px;
+  height: auto;
+  display: block;
+  margin: auto;
+  border-radius: 10px;
+  
+
+
+}
+body{
+
+    background-color: black;
+    color: aliceblue;
+    box-shadow: 0 0 10px red ;
+    text-shadow: 0 0 10px blue ;
+    text-align: center;
+   border-style: i;
+
+}
+.mosds {
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s ease;
+    text-decoration: none;
+    color: rgb(244, 233, 233);
+    border: 1px solid #333;
+    margin-top: 100px;
+    margin-left: 150px;
+    margin-right: 150px;
+    box-shadow: 0 0 10px aqua;
+    text-shadow: 0 0 10PX red;
+    background-color: #333;
+}
+.butoon{
+    border: none;
+    border-radius: 25px;
+    padding: 10px 20px;
+    color: rgb(67, 120, 120);
+}
+
+.mosds :hover{
+   
+   transition: all 0.30s ease;
+   border-radius: 10px 5px 15px 20px;
+
+
+}
+.mo{ 
+    font-family: 'Courier New', Courier, monospace;
+    animation: bounce 0.5s;
+   
+}
+
+ .mo:hover{
+    padding-left: 10px;
+    border-top: 3px solid blue;
+     border-left: 3px solid rgb(33, 172, 96);
+      border-right: 10px solid rgb(110, 138, 46);
+      border-radius: 10px 5px 15px 20px;
+      transform: scale(1.2);
+      
+}
+nav a{
+    position: absolute;
+  padding: px;
+  text-align: center;
+  margin-top: 20px;
+  text-decoration: none;
+  color: aliceblue;
+ margin-left: -16px;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+  border: 1px solid #333;
+  background-color: rgb(52, 77, 77);
+}
+@keyframes blink {
+    0% ,100% {opacity: 1;}
+    50% {opacity: 0;}
+}
+.text{
+    animation: blink 1s infinite;
+}

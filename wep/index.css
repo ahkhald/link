@@ -1,0 +1,32 @@
+body{
+    display: flex;
+    justify-content: center;
+   align-items: center;
+   height: 100vh;
+   color: rgb(206, 196, 196);
+   text-align: center;
+   background: repeat-x  url(./imge/screen.jpg) ;
+}
+#start{
+    position: absolute;
+     text-decoration: none;
+    top: 20%;
+    left: 50%; 
+    transform: translate(-50%,-50%); 
+    padding: 20px;
+    border-radius: 50%;
+    border-color:black;
+    font-size: 20px;
+    cursor: pointer;
+    background-image: url(./imge/screen.jpg);
+    color: aliceblue;
+
+}
+#start:hover{
+    background-color: aqua;
+   
+}
+body :hover{
+    box-shadow: 0 8px 16px 0 rgb(34, 175, 175);
+   transform: scale(1.05);
+}
